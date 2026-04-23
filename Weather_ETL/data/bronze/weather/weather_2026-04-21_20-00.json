@@ -1,0 +1,5775 @@
+{
+    "560064": {
+        "api_call_timestamp": "2026-04-21T19:58:40.653185+05:30",
+        "weather_data_time": "2026-04-21T19:58:40+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5533,
+                "lat": 13.149
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.25,
+                "feels_like": 29.81,
+                "temp_min": 29.84,
+                "temp_max": 32.84,
+                "pressure": 1007,
+                "humidity": 28,
+                "sea_level": 1007,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781720,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731624,
+                "sunset": 1776776581
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560077": {
+        "api_call_timestamp": "2026-04-21T19:58:41.748581+05:30",
+        "weather_data_time": "2026-04-21T19:58:41+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6489,
+                "lat": 13.0636
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.44,
+                "feels_like": 29.92,
+                "temp_min": 30.04,
+                "temp_max": 33.04,
+                "pressure": 1007,
+                "humidity": 27,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781721,
+            "sys": {
+                "type": 2,
+                "id": 2094561,
+                "country": "IN",
+                "sunrise": 1776731606,
+                "sunset": 1776776553
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560116": {
+        "api_call_timestamp": "2026-04-21T19:58:42.827862+05:30",
+        "weather_data_time": "2026-04-21T19:58:42+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5206,
+                "lat": 12.7903
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.31,
+                "feels_like": 32.37,
+                "temp_min": 31.65,
+                "temp_max": 33.98,
+                "pressure": 1006,
+                "humidity": 38,
+                "sea_level": 1006,
+                "grnd_level": 920
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 6.99,
+                "deg": 113,
+                "gust": 12.15
+            },
+            "clouds": {
+                "all": 2
+            },
+            "dt": 1776781722,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731651,
+                "sunset": 1776776569
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560073": {
+        "api_call_timestamp": "2026-04-21T19:58:43.916813+05:30",
+        "weather_data_time": "2026-04-21T19:58:43+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6293,
+                "lat": 13.4431
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.68,
+                "feels_like": 28.72,
+                "temp_min": 30.68,
+                "temp_max": 30.68,
+                "pressure": 1007,
+                "humidity": 17,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.91,
+                "deg": 114,
+                "gust": 6.19
+            },
+            "clouds": {
+                "all": 3
+            },
+            "dt": 1776781723,
+            "sys": {
+                "type": 1,
+                "id": 9208,
+                "country": "IN",
+                "sunrise": 1776731590,
+                "sunset": 1776776578
+            },
+            "timezone": 19800,
+            "id": 1274243,
+            "name": "Chik Ball\u0101pur",
+            "cod": 200
+        }
+    },
+    "560091": {
+        "api_call_timestamp": "2026-04-21T19:58:45.009598+05:30",
+        "weather_data_time": "2026-04-21T19:58:45+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.451,
+                "lat": 12.9997
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.42,
+                "feels_like": 32.01,
+                "temp_min": 31.01,
+                "temp_max": 33.34,
+                "pressure": 1006,
+                "humidity": 35,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.31,
+                "deg": 114,
+                "gust": 9.12
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781725,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731656,
+                "sunset": 1776776597
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "562106": {
+        "api_call_timestamp": "2026-04-21T19:58:46.103257+05:30",
+        "weather_data_time": "2026-04-21T19:58:46+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.75,
+                "lat": 12.73
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.83,
+                "feels_like": 29.93,
+                "temp_min": 30.71,
+                "temp_max": 32.79,
+                "pressure": 1007,
+                "humidity": 22,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 6.06,
+                "deg": 122,
+                "gust": 11.33
+            },
+            "clouds": {
+                "all": 3
+            },
+            "dt": 1776781726,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731599,
+                "sunset": 1776776511
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "562107": {
+        "api_call_timestamp": "2026-04-21T19:58:47.206347+05:30",
+        "weather_data_time": "2026-04-21T19:58:47+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.75,
+                "lat": 12.8
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.81,
+                "feels_like": 30.72,
+                "temp_min": 30.83,
+                "temp_max": 33.16,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781727,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731595,
+                "sunset": 1776776515
+            },
+            "timezone": 19800,
+            "id": 1269934,
+            "name": "Hos\u016br",
+            "cod": 200
+        }
+    },
+    "562157": {
+        "api_call_timestamp": "2026-04-21T19:58:48.304028+05:30",
+        "weather_data_time": "2026-04-21T19:58:48+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.65,
+                "lat": 13.18
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.35,
+                "feels_like": 28.87,
+                "temp_min": 29.98,
+                "temp_max": 31.47,
+                "pressure": 1007,
+                "humidity": 27,
+                "sea_level": 1007,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781728,
+            "sys": {
+                "type": 1,
+                "id": 9208,
+                "country": "IN",
+                "sunrise": 1776731599,
+                "sunset": 1776776559
+            },
+            "timezone": 19800,
+            "id": 6695241,
+            "name": "BIAL 2 Wheeler Parking",
+            "cod": 200
+        }
+    },
+    "562162": {
+        "api_call_timestamp": "2026-04-21T19:58:49.371804+05:30",
+        "weather_data_time": "2026-04-21T19:52:48+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4627,
+                "lat": 13.0418
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.52,
+                "feels_like": 31.99,
+                "temp_min": 30.92,
+                "temp_max": 33.25,
+                "pressure": 1006,
+                "humidity": 34,
+                "sea_level": 1006,
+                "grnd_level": 910
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.24,
+                "deg": 113,
+                "gust": 9.07
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781368,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731651,
+                "sunset": 1776776597
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "562125": {
+        "api_call_timestamp": "2026-04-21T19:58:50.449695+05:30",
+        "weather_data_time": "2026-04-21T19:58:50+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.75,
+                "lat": 12.88
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.27,
+                "temp_min": 30.71,
+                "temp_max": 33.04,
+                "pressure": 1007,
+                "humidity": 28,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781730,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731591,
+                "sunset": 1776776519
+            },
+            "timezone": 19800,
+            "id": 1277935,
+            "name": "B\u0101gal\u016br",
+            "cod": 200
+        }
+    },
+    "562130": {
+        "api_call_timestamp": "2026-04-21T19:58:51.540009+05:30",
+        "weather_data_time": "2026-04-21T19:58:51+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.43,
+                "lat": 12.99
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.32,
+                "feels_like": 31.88,
+                "temp_min": 31.03,
+                "temp_max": 33.36,
+                "pressure": 1006,
+                "humidity": 35,
+                "sea_level": 1006,
+                "grnd_level": 912
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.23,
+                "deg": 115,
+                "gust": 9.37
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781731,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731662,
+                "sunset": 1776776602
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "560037": {
+        "api_call_timestamp": "2026-04-21T19:58:52.834013+05:30",
+        "weather_data_time": "2026-04-21T19:55:40+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7162,
+                "lat": 12.9551
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.59,
+                "feels_like": 30.16,
+                "temp_min": 30.12,
+                "temp_max": 33.12,
+                "pressure": 1007,
+                "humidity": 28,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781540,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731595,
+                "sunset": 1776776531
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560016": {
+        "api_call_timestamp": "2026-04-21T19:58:53.917821+05:30",
+        "weather_data_time": "2026-04-21T19:58:53+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6828,
+                "lat": 13.0141
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.41,
+                "feels_like": 29.89,
+                "temp_min": 30.1,
+                "temp_max": 33.1,
+                "pressure": 1007,
+                "humidity": 27,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781733,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731600,
+                "sunset": 1776776542
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560065": {
+        "api_call_timestamp": "2026-04-21T19:58:55.006700+05:30",
+        "weather_data_time": "2026-04-21T19:58:55+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5688,
+                "lat": 13.0686
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.84,
+                "feels_like": 30.53,
+                "temp_min": 29.95,
+                "temp_max": 32.95,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781735,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731625,
+                "sunset": 1776776573
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560024": {
+        "api_call_timestamp": "2026-04-21T19:58:56.090003+05:30",
+        "weather_data_time": "2026-04-21T19:52:02+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5882,
+                "lat": 13.0258
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.81,
+                "feels_like": 30.49,
+                "temp_min": 29.93,
+                "temp_max": 32.93,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781322,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731622,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560094": {
+        "api_call_timestamp": "2026-04-21T19:58:57.193786+05:30",
+        "weather_data_time": "2026-04-21T19:58:57+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5711,
+                "lat": 12.0353
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "scattered clouds",
+                    "icon": "03n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.22,
+                "feels_like": 29.23,
+                "temp_min": 31.22,
+                "temp_max": 31.22,
+                "pressure": 1006,
+                "humidity": 19,
+                "sea_level": 1006,
+                "grnd_level": 946
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.75,
+                "deg": 109,
+                "gust": 8.56
+            },
+            "clouds": {
+                "all": 32
+            },
+            "dt": 1776781737,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731679,
+                "sunset": 1776776517
+            },
+            "timezone": 19800,
+            "id": 1263101,
+            "name": "Mettur",
+            "cod": 200
+        }
+    },
+    "560092": {
+        "api_call_timestamp": "2026-04-21T19:58:58.264694+05:30",
+        "weather_data_time": "2026-04-21T19:50:02+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6006,
+                "lat": 13.0541
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.71,
+                "feels_like": 30.29,
+                "temp_min": 29.95,
+                "temp_max": 32.96,
+                "pressure": 1007,
+                "humidity": 28,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781202,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731618,
+                "sunset": 1776776564
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560006": {
+        "api_call_timestamp": "2026-04-21T19:58:59.356064+05:30",
+        "weather_data_time": "2026-04-21T19:58:59+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5833,
+                "lat": 13.0168
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.67,
+                "feels_like": 30.45,
+                "temp_min": 29.77,
+                "temp_max": 32.77,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781739,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731624,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560001": {
+        "api_call_timestamp": "2026-04-21T19:59:00.442779+05:30",
+        "weather_data_time": "2026-04-21T19:50:03+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5964,
+                "lat": 12.9752
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.64,
+                "feels_like": 30.41,
+                "temp_min": 29.94,
+                "temp_max": 32.94,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781203,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731623,
+                "sunset": 1776776561
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560051": {
+        "api_call_timestamp": "2026-04-21T19:59:01.701072+05:30",
+        "weather_data_time": "2026-04-21T19:59:01+05:30",
+        "response": {
+            "coord": {
+                "lon": 78.0118,
+                "lat": 12.1554
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.43,
+                "feels_like": 28.67,
+                "temp_min": 30.43,
+                "temp_max": 30.43,
+                "pressure": 1006,
+                "humidity": 22,
+                "sea_level": 1006,
+                "grnd_level": 951
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.8,
+                "deg": 103,
+                "gust": 9.46
+            },
+            "clouds": {
+                "all": 9
+            },
+            "dt": 1776781741,
+            "sys": {
+                "type": 2,
+                "id": 2093689,
+                "country": "IN",
+                "sunrise": 1776731567,
+                "sunset": 1776776418
+            },
+            "timezone": 19800,
+            "id": 1260407,
+            "name": "P\u0101pp\u0101rappatti",
+            "cod": 200
+        }
+    },
+    "560025": {
+        "api_call_timestamp": "2026-04-21T19:59:02.775675+05:30",
+        "weather_data_time": "2026-04-21T19:59:01+05:30",
+        "response": {
+            "coord": {
+                "lon": 78.0118,
+                "lat": 12.1554
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.43,
+                "feels_like": 28.67,
+                "temp_min": 30.43,
+                "temp_max": 30.43,
+                "pressure": 1006,
+                "humidity": 22,
+                "sea_level": 1006,
+                "grnd_level": 951
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.8,
+                "deg": 103,
+                "gust": 9.46
+            },
+            "clouds": {
+                "all": 9
+            },
+            "dt": 1776781741,
+            "sys": {
+                "type": 2,
+                "id": 2093689,
+                "country": "IN",
+                "sunrise": 1776731567,
+                "sunset": 1776776418
+            },
+            "timezone": 19800,
+            "id": 1260407,
+            "name": "P\u0101pp\u0101rappatti",
+            "cod": 200
+        }
+    },
+    "560030": {
+        "api_call_timestamp": "2026-04-21T19:59:03.858581+05:30",
+        "weather_data_time": "2026-04-21T19:55:04+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6022,
+                "lat": 12.9493
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.73,
+                "feels_like": 30.62,
+                "temp_min": 30.09,
+                "temp_max": 33.09,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781504,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731623,
+                "sunset": 1776776558
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560002": {
+        "api_call_timestamp": "2026-04-21T19:59:04.952593+05:30",
+        "weather_data_time": "2026-04-21T19:50:10+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5946,
+                "lat": 12.9716
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.65,
+                "feels_like": 30.43,
+                "temp_min": 29.95,
+                "temp_max": 32.96,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781210,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731624,
+                "sunset": 1776776561
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560060": {
+        "api_call_timestamp": "2026-04-21T19:59:06.041428+05:30",
+        "weather_data_time": "2026-04-21T19:59:06+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4816,
+                "lat": 12.9156
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.25,
+                "feels_like": 32.11,
+                "temp_min": 31.33,
+                "temp_max": 33.66,
+                "pressure": 1006,
+                "humidity": 37,
+                "sea_level": 1006,
+                "grnd_level": 915
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 0.89,
+                "deg": 113,
+                "gust": 2.68
+            },
+            "clouds": {
+                "all": 4
+            },
+            "dt": 1776781746,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731654,
+                "sunset": 1776776585
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560059": {
+        "api_call_timestamp": "2026-04-21T19:59:07.123566+05:30",
+        "weather_data_time": "2026-04-21T19:56:25+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5012,
+                "lat": 12.9244
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.26,
+                "feels_like": 31.65,
+                "temp_min": 31.33,
+                "temp_max": 33.66,
+                "pressure": 1006,
+                "humidity": 34,
+                "sea_level": 1006,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781585,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731648,
+                "sunset": 1776776581
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560034": {
+        "api_call_timestamp": "2026-04-21T19:59:08.198972+05:30",
+        "weather_data_time": "2026-04-21T19:59:08+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6215,
+                "lat": 12.9297
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.77,
+                "feels_like": 30.56,
+                "temp_min": 30.66,
+                "temp_max": 32.99,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781748,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731619,
+                "sunset": 1776776553
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560018": {
+        "api_call_timestamp": "2026-04-21T19:59:09.288512+05:30",
+        "weather_data_time": "2026-04-21T19:59:09+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.555,
+                "lat": 12.9648
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.28,
+                "feels_like": 31.39,
+                "temp_min": 30.83,
+                "temp_max": 33.16,
+                "pressure": 1006,
+                "humidity": 32,
+                "sea_level": 1006,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781749,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731633,
+                "sunset": 1776776570
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560068": {
+        "api_call_timestamp": "2026-04-21T19:59:10.365930+05:30",
+        "weather_data_time": "2026-04-21T19:59:10+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6308,
+                "lat": 12.907
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.9,
+                "feels_like": 30.82,
+                "temp_min": 30.77,
+                "temp_max": 33.1,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781750,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731618,
+                "sunset": 1776776549
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560099": {
+        "api_call_timestamp": "2026-04-21T19:59:11.460473+05:30",
+        "weather_data_time": "2026-04-21T19:59:11+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6881,
+                "lat": 12.8193
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.6,
+                "feels_like": 30.71,
+                "temp_min": 30.64,
+                "temp_max": 32.97,
+                "pressure": 1007,
+                "humidity": 33,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781751,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731609,
+                "sunset": 1776776531
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560062": {
+        "api_call_timestamp": "2026-04-21T19:59:12.538428+05:30",
+        "weather_data_time": "2026-04-21T19:59:12+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5579,
+                "lat": 12.8871
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.51,
+                "feels_like": 30.73,
+                "temp_min": 30.71,
+                "temp_max": 33.04,
+                "pressure": 1006,
+                "humidity": 34,
+                "sea_level": 1006,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781752,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731637,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560105": {
+        "api_call_timestamp": "2026-04-21T19:59:13.626817+05:30",
+        "weather_data_time": "2026-04-21T19:59:13+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6378,
+                "lat": 12.7868
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.48,
+                "feels_like": 30.7,
+                "temp_min": 30.68,
+                "temp_max": 33.01,
+                "pressure": 1007,
+                "humidity": 34,
+                "sea_level": 1007,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781753,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731623,
+                "sunset": 1776776541
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560070": {
+        "api_call_timestamp": "2026-04-21T19:59:14.716947+05:30",
+        "weather_data_time": "2026-04-21T19:59:14+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5576,
+                "lat": 12.9186
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.66,
+                "feels_like": 30.91,
+                "temp_min": 30.74,
+                "temp_max": 33.07,
+                "pressure": 1006,
+                "humidity": 34,
+                "sea_level": 1006,
+                "grnd_level": 914
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781754,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731635,
+                "sunset": 1776776567
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560098": {
+        "api_call_timestamp": "2026-04-21T19:59:15.812619+05:30",
+        "weather_data_time": "2026-04-21T19:59:15+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5108,
+                "lat": 12.9206
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.15,
+                "feels_like": 31.66,
+                "temp_min": 31.23,
+                "temp_max": 33.57,
+                "pressure": 1006,
+                "humidity": 35,
+                "sea_level": 1006,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781755,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731646,
+                "sunset": 1776776579
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560088": {
+        "api_call_timestamp": "2026-04-21T19:59:16.889662+05:30",
+        "weather_data_time": "2026-04-21T19:59:16+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4788,
+                "lat": 13.134
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.5,
+                "feels_like": 31.53,
+                "temp_min": 30.32,
+                "temp_max": 33.32,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 907
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.46,
+                "deg": 108,
+                "gust": 9.92
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781756,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731643,
+                "sunset": 1776776598
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "560058": {
+        "api_call_timestamp": "2026-04-21T19:59:17.984380+05:30",
+        "weather_data_time": "2026-04-21T19:59:17+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5233,
+                "lat": 13.0107
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.95,
+                "feels_like": 30.88,
+                "temp_min": 30.08,
+                "temp_max": 33.09,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781757,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731639,
+                "sunset": 1776776580
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560054": {
+        "api_call_timestamp": "2026-04-21T19:59:19.078634+05:30",
+        "weather_data_time": "2026-04-21T19:59:19+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5637,
+                "lat": 13.0298
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.79,
+                "feels_like": 30.58,
+                "temp_min": 29.83,
+                "temp_max": 32.83,
+                "pressure": 1006,
+                "humidity": 30,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781759,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731628,
+                "sunset": 1776776572
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560022": {
+        "api_call_timestamp": "2026-04-21T19:59:20.153717+05:30",
+        "weather_data_time": "2026-04-21T19:59:12+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5408,
+                "lat": 13.0291
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.89,
+                "feels_like": 30.81,
+                "temp_min": 29.94,
+                "temp_max": 32.94,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781752,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731633,
+                "sunset": 1776776577
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560010": {
+        "api_call_timestamp": "2026-04-21T19:59:21.244674+05:30",
+        "weather_data_time": "2026-04-21T19:59:21+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5495,
+                "lat": 12.9777
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.88,
+                "feels_like": 30.8,
+                "temp_min": 30.12,
+                "temp_max": 33.12,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781761,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731634,
+                "sunset": 1776776572
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560079": {
+        "api_call_timestamp": "2026-04-21T19:59:22.322393+05:30",
+        "weather_data_time": "2026-04-21T19:59:22+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5283,
+                "lat": 12.9875
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.37,
+                "feels_like": 31.65,
+                "temp_min": 30.7,
+                "temp_max": 33.03,
+                "pressure": 1006,
+                "humidity": 33,
+                "sea_level": 1006,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781762,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731639,
+                "sunset": 1776776578
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560055": {
+        "api_call_timestamp": "2026-04-21T19:59:23.390610+05:30",
+        "weather_data_time": "2026-04-21T19:50:59+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5649,
+                "lat": 13.0061
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.71,
+                "feels_like": 30.49,
+                "temp_min": 29.81,
+                "temp_max": 32.81,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781259,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731629,
+                "sunset": 1776776570
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560072": {
+        "api_call_timestamp": "2026-04-21T19:59:24.464764+05:30",
+        "weather_data_time": "2026-04-21T19:59:24+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5156,
+                "lat": 12.9552
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.27,
+                "feels_like": 31.67,
+                "temp_min": 31.12,
+                "temp_max": 33.45,
+                "pressure": 1006,
+                "humidity": 34,
+                "sea_level": 1006,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781764,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731643,
+                "sunset": 1776776579
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560003": {
+        "api_call_timestamp": "2026-04-21T19:59:25.543879+05:30",
+        "weather_data_time": "2026-04-21T19:59:25+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.572,
+                "lat": 13.0027
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.78,
+                "feels_like": 30.68,
+                "temp_min": 29.9,
+                "temp_max": 32.9,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781765,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731627,
+                "sunset": 1776776568
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "562149": {
+        "api_call_timestamp": "2026-04-21T19:59:26.626589+05:30",
+        "weather_data_time": "2026-04-21T19:50:03+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5687,
+                "lat": 12.9418
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.68,
+                "feels_like": 30.68,
+                "temp_min": 30.55,
+                "temp_max": 32.88,
+                "pressure": 1007,
+                "humidity": 32,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781203,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731631,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560004": {
+        "api_call_timestamp": "2026-04-21T19:59:27.716500+05:30",
+        "weather_data_time": "2026-04-21T19:59:27+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5735,
+                "lat": 12.9454
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.77,
+                "feels_like": 30.79,
+                "temp_min": 30.58,
+                "temp_max": 32.91,
+                "pressure": 1007,
+                "humidity": 32,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781767,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731630,
+                "sunset": 1776776565
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560083": {
+        "api_call_timestamp": "2026-04-21T19:59:28.807466+05:30",
+        "weather_data_time": "2026-04-21T19:59:28+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.609,
+                "lat": 12.8206
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.3,
+                "feels_like": 30.61,
+                "temp_min": 30.55,
+                "temp_max": 32.88,
+                "pressure": 1007,
+                "humidity": 35,
+                "sea_level": 1007,
+                "grnd_level": 914
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781768,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731628,
+                "sunset": 1776776550
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560089": {
+        "api_call_timestamp": "2026-04-21T19:59:29.886400+05:30",
+        "weather_data_time": "2026-04-21T19:59:29+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4911,
+                "lat": 13.1335
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.41,
+                "feels_like": 31.42,
+                "temp_min": 30.27,
+                "temp_max": 33.27,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 907
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.46,
+                "deg": 108,
+                "gust": 9.92
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781769,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731640,
+                "sunset": 1776776595
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "560066": {
+        "api_call_timestamp": "2026-04-21T19:59:30.981483+05:30",
+        "weather_data_time": "2026-04-21T19:59:30+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7322,
+                "lat": 12.9872
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.39,
+                "feels_like": 29.79,
+                "temp_min": 30.05,
+                "temp_max": 33.05,
+                "pressure": 1007,
+                "humidity": 26,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781770,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731590,
+                "sunset": 1776776529
+            },
+            "timezone": 19800,
+            "id": 1269936,
+            "name": "Hoskote",
+            "cod": 200
+        }
+    },
+    "560075": {
+        "api_call_timestamp": "2026-04-21T19:59:32.055674+05:30",
+        "weather_data_time": "2026-04-21T19:54:50+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6645,
+                "lat": 12.9689
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.46,
+                "feels_like": 30.12,
+                "temp_min": 29.96,
+                "temp_max": 32.96,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781490,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731607,
+                "sunset": 1776776544
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560017": {
+        "api_call_timestamp": "2026-04-21T19:59:33.158651+05:30",
+        "weather_data_time": "2026-04-21T19:59:33+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.1139,
+                "lat": 12.1666
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "scattered clouds",
+                    "icon": "03n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.96,
+                "feels_like": 29.85,
+                "temp_min": 31.96,
+                "temp_max": 31.96,
+                "pressure": 1006,
+                "humidity": 18,
+                "sea_level": 1006,
+                "grnd_level": 930
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.37,
+                "deg": 133,
+                "gust": 6.81
+            },
+            "clouds": {
+                "all": 38
+            },
+            "dt": 1776781773,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731782,
+                "sunset": 1776776634
+            },
+            "timezone": 19800,
+            "id": 1266267,
+            "name": "Kolleg\u0101l",
+            "cod": 200
+        }
+    },
+    "560047": {
+        "api_call_timestamp": "2026-04-21T19:59:34.249082+05:30",
+        "weather_data_time": "2026-04-21T19:50:03+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5687,
+                "lat": 12.9418
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.68,
+                "feels_like": 30.68,
+                "temp_min": 30.55,
+                "temp_max": 32.88,
+                "pressure": 1007,
+                "humidity": 32,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781203,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731631,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560080": {
+        "api_call_timestamp": "2026-04-21T19:59:35.388595+05:30",
+        "weather_data_time": "2026-04-21T19:59:35+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5767,
+                "lat": 13.0093
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.77,
+                "feels_like": 30.56,
+                "temp_min": 29.85,
+                "temp_max": 32.85,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781775,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731626,
+                "sunset": 1776776568
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560119": {
+        "api_call_timestamp": "2026-04-21T19:59:36.464031+05:30",
+        "weather_data_time": "2026-04-21T19:59:36+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5675,
+                "lat": 13.1483
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.22,
+                "feels_like": 29.78,
+                "temp_min": 29.88,
+                "temp_max": 32.88,
+                "pressure": 1007,
+                "humidity": 28,
+                "sea_level": 1007,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781776,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731621,
+                "sunset": 1776776577
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560084": {
+        "api_call_timestamp": "2026-04-21T19:59:37.553626+05:30",
+        "weather_data_time": "2026-04-21T19:59:37+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6247,
+                "lat": 13.0105
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.61,
+                "feels_like": 30.28,
+                "temp_min": 29.99,
+                "temp_max": 32.99,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781777,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731614,
+                "sunset": 1776776556
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560026": {
+        "api_call_timestamp": "2026-04-21T19:59:38.639181+05:30",
+        "weather_data_time": "2026-04-21T19:52:34+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.543,
+                "lat": 12.9453
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.08,
+                "feels_like": 31.29,
+                "temp_min": 30.98,
+                "temp_max": 33.31,
+                "pressure": 1006,
+                "humidity": 33,
+                "sea_level": 1006,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781354,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731637,
+                "sunset": 1776776572
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560074": {
+        "api_call_timestamp": "2026-04-21T19:59:39.739268+05:30",
+        "weather_data_time": "2026-04-21T19:59:39+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4466,
+                "lat": 12.8798
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.35,
+                "feels_like": 32.98,
+                "temp_min": 31.55,
+                "temp_max": 33.88,
+                "pressure": 1006,
+                "humidity": 41,
+                "sea_level": 1006,
+                "grnd_level": 916
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 0.89,
+                "deg": 113,
+                "gust": 2.68
+            },
+            "clouds": {
+                "all": 3
+            },
+            "dt": 1776781779,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731664,
+                "sunset": 1776776592
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560110": {
+        "api_call_timestamp": "2026-04-21T19:59:40.827831+05:30",
+        "weather_data_time": "2026-04-21T19:59:40+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4756,
+                "lat": 12.9582
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.21,
+                "feels_like": 31.89,
+                "temp_min": 31.08,
+                "temp_max": 33.41,
+                "pressure": 1006,
+                "humidity": 36,
+                "sea_level": 1006,
+                "grnd_level": 913
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 0.89,
+                "deg": 113,
+                "gust": 2.68
+            },
+            "clouds": {
+                "all": 5
+            },
+            "dt": 1776781780,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731653,
+                "sunset": 1776776589
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560050": {
+        "api_call_timestamp": "2026-04-21T19:59:41.916645+05:30",
+        "weather_data_time": "2026-04-21T19:59:41+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5647,
+                "lat": 12.9376
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.82,
+                "temp_min": 30.61,
+                "temp_max": 32.94,
+                "pressure": 1007,
+                "humidity": 33,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781781,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731633,
+                "sunset": 1776776567
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560100": {
+        "api_call_timestamp": "2026-04-21T19:59:43.007828+05:30",
+        "weather_data_time": "2026-04-21T19:59:43+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6635,
+                "lat": 12.8401
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.41,
+                "feels_like": 30.38,
+                "temp_min": 30.46,
+                "temp_max": 32.79,
+                "pressure": 1007,
+                "humidity": 32,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781783,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731614,
+                "sunset": 1776776538
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560076": {
+        "api_call_timestamp": "2026-04-21T19:59:44.096786+05:30",
+        "weather_data_time": "2026-04-21T19:59:44+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6101,
+                "lat": 12.9105
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.66,
+                "feels_like": 30.66,
+                "temp_min": 30.65,
+                "temp_max": 32.98,
+                "pressure": 1007,
+                "humidity": 32,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781784,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731623,
+                "sunset": 1776776554
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560029": {
+        "api_call_timestamp": "2026-04-21T19:59:45.175605+05:30",
+        "weather_data_time": "2026-04-21T19:59:45+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6103,
+                "lat": 12.922
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.76,
+                "feels_like": 30.66,
+                "temp_min": 30.7,
+                "temp_max": 33.03,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781785,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731622,
+                "sunset": 1776776555
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560109": {
+        "api_call_timestamp": "2026-04-21T19:59:46.265571+05:30",
+        "weather_data_time": "2026-04-21T19:52:23+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5361,
+                "lat": 12.8661
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.56,
+                "feels_like": 30.79,
+                "temp_min": 30.79,
+                "temp_max": 33.12,
+                "pressure": 1007,
+                "humidity": 34,
+                "sea_level": 1007,
+                "grnd_level": 916
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781343,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731643,
+                "sunset": 1776776570
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560041": {
+        "api_call_timestamp": "2026-04-21T19:59:47.363477+05:30",
+        "weather_data_time": "2026-04-21T19:59:47+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5924,
+                "lat": 12.9198
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.56,
+                "feels_like": 30.67,
+                "temp_min": 30.57,
+                "temp_max": 32.9,
+                "pressure": 1007,
+                "humidity": 33,
+                "sea_level": 1007,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781787,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731627,
+                "sunset": 1776776559
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560013": {
+        "api_call_timestamp": "2026-04-21T19:59:48.437909+05:30",
+        "weather_data_time": "2026-04-21T19:59:48+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5465,
+                "lat": 13.0643
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.86,
+                "feels_like": 30.55,
+                "temp_min": 29.81,
+                "temp_max": 32.81,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781788,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731630,
+                "sunset": 1776776578
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560009": {
+        "api_call_timestamp": "2026-04-21T19:59:49.526866+05:30",
+        "weather_data_time": "2026-04-21T19:55:25+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5777,
+                "lat": 12.9687
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.58,
+                "temp_min": 29.97,
+                "temp_max": 32.97,
+                "pressure": 1007,
+                "humidity": 31,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781525,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731628,
+                "sunset": 1776776565
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560104": {
+        "api_call_timestamp": "2026-04-21T19:59:50.595716+05:30",
+        "weather_data_time": "2026-04-21T19:56:20+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5352,
+                "lat": 12.9632
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.22,
+                "feels_like": 31.46,
+                "temp_min": 30.9,
+                "temp_max": 33.23,
+                "pressure": 1006,
+                "humidity": 33,
+                "sea_level": 1006,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781580,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731638,
+                "sunset": 1776776575
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560096": {
+        "api_call_timestamp": "2026-04-21T19:59:51.685709+05:30",
+        "weather_data_time": "2026-04-21T19:59:51+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5359,
+                "lat": 13.0114
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.01,
+                "feels_like": 30.95,
+                "temp_min": 30.13,
+                "temp_max": 33.13,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781791,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731635,
+                "sunset": 1776776577
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560086": {
+        "api_call_timestamp": "2026-04-21T19:59:52.773516+05:30",
+        "weather_data_time": "2026-04-21T19:50:03+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5497,
+                "lat": 13.0005
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.74,
+                "feels_like": 30.64,
+                "temp_min": 29.89,
+                "temp_max": 32.89,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781203,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731633,
+                "sunset": 1776776574
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560112": {
+        "api_call_timestamp": "2026-04-21T19:59:53.852795+05:30",
+        "weather_data_time": "2026-04-21T19:59:53+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5524,
+                "lat": 13.2677
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.1,
+                "feels_like": 28.58,
+                "temp_min": 30.08,
+                "temp_max": 33.09,
+                "pressure": 1007,
+                "humidity": 26,
+                "sea_level": 1007,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781793,
+            "sys": {
+                "type": 1,
+                "id": 9208,
+                "country": "IN",
+                "sunrise": 1776731618,
+                "sunset": 1776776587
+            },
+            "timezone": 19800,
+            "id": 1272473,
+            "name": "Dod Ball\u0101pur",
+            "cod": 200
+        }
+    },
+    "560008": {
+        "api_call_timestamp": "2026-04-21T19:59:54.945771+05:30",
+        "weather_data_time": "2026-04-21T19:59:54+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6426,
+                "lat": 12.9685
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.64,
+                "feels_like": 30.41,
+                "temp_min": 30.08,
+                "temp_max": 33.08,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781794,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731612,
+                "sunset": 1776776550
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560032": {
+        "api_call_timestamp": "2026-04-21T19:59:56.043913+05:30",
+        "weather_data_time": "2026-04-21T19:59:56+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5928,
+                "lat": 13.0216
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.74,
+                "feels_like": 30.52,
+                "temp_min": 29.89,
+                "temp_max": 32.89,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781796,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731621,
+                "sunset": 1776776564
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560090": {
+        "api_call_timestamp": "2026-04-21T19:59:57.133817+05:30",
+        "weather_data_time": "2026-04-21T19:59:57+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4973,
+                "lat": 13.0863
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.38,
+                "feels_like": 31.38,
+                "temp_min": 30.26,
+                "temp_max": 33.26,
+                "pressure": 1006,
+                "humidity": 31,
+                "sea_level": 1006,
+                "grnd_level": 909
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.41,
+                "deg": 111,
+                "gust": 9.38
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781797,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731641,
+                "sunset": 1776776591
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560007": {
+        "api_call_timestamp": "2026-04-21T19:59:58.220688+05:30",
+        "weather_data_time": "2026-04-21T19:59:33+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.1139,
+                "lat": 12.1666
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "scattered clouds",
+                    "icon": "03n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.96,
+                "feels_like": 29.85,
+                "temp_min": 31.96,
+                "temp_max": 31.96,
+                "pressure": 1006,
+                "humidity": 18,
+                "sea_level": 1006,
+                "grnd_level": 930
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.37,
+                "deg": 133,
+                "gust": 6.81
+            },
+            "clouds": {
+                "all": 38
+            },
+            "dt": 1776781773,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731782,
+                "sunset": 1776776634
+            },
+            "timezone": 19800,
+            "id": 1266267,
+            "name": "Kolleg\u0101l",
+            "cod": 200
+        }
+    },
+    "560049": {
+        "api_call_timestamp": "2026-04-21T19:59:59.298800+05:30",
+        "weather_data_time": "2026-04-21T19:59:59+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7099,
+                "lat": 13.0188
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.44,
+                "feels_like": 29.92,
+                "temp_min": 30.14,
+                "temp_max": 33.14,
+                "pressure": 1007,
+                "humidity": 27,
+                "sea_level": 1007,
+                "grnd_level": 909
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781799,
+            "sys": {
+                "type": 2,
+                "id": 2094561,
+                "country": "IN",
+                "sunrise": 1776731593,
+                "sunset": 1776776536
+            },
+            "timezone": 19800,
+            "id": 1269936,
+            "name": "Hoskote",
+            "cod": 200
+        }
+    },
+    "560036": {
+        "api_call_timestamp": "2026-04-21T20:00:00.389530+05:30",
+        "weather_data_time": "2026-04-21T20:00:00+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.686,
+                "lat": 13.0108
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.42,
+                "feels_like": 29.9,
+                "temp_min": 30.1,
+                "temp_max": 33.1,
+                "pressure": 1008,
+                "humidity": 27,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781800,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731599,
+                "sunset": 1776776541
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560115": {
+        "api_call_timestamp": "2026-04-21T20:00:01.478661+05:30",
+        "weather_data_time": "2026-04-21T19:50:05+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5461,
+                "lat": 13.0461
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.9,
+                "feels_like": 30.59,
+                "temp_min": 29.88,
+                "temp_max": 32.88,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781205,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731631,
+                "sunset": 1776776577
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560300": {
+        "api_call_timestamp": "2026-04-21T20:00:02.568734+05:30",
+        "weather_data_time": "2026-04-21T20:00:02+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.704,
+                "lat": 13.1989
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.22,
+                "feels_like": 28.82,
+                "temp_min": 30.01,
+                "temp_max": 31.49,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781802,
+            "sys": {
+                "type": 1,
+                "id": 9208,
+                "country": "IN",
+                "sunrise": 1776731585,
+                "sunset": 1776776547
+            },
+            "timezone": 19800,
+            "id": 6695241,
+            "name": "BIAL 2 Wheeler Parking",
+            "cod": 200
+        }
+    },
+    "560045": {
+        "api_call_timestamp": "2026-04-21T20:00:03.656804+05:30",
+        "weather_data_time": "2026-04-21T20:00:03+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6208,
+                "lat": 13.0326
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.27,
+                "temp_min": 30.06,
+                "temp_max": 33.07,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781803,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731614,
+                "sunset": 1776776558
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560043": {
+        "api_call_timestamp": "2026-04-21T20:00:04.737662+05:30",
+        "weather_data_time": "2026-04-21T20:00:04+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6524,
+                "lat": 13.0138
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.29,
+                "feels_like": 29.85,
+                "temp_min": 29.89,
+                "temp_max": 32.89,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781804,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731607,
+                "sunset": 1776776550
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560005": {
+        "api_call_timestamp": "2026-04-21T20:00:05.897248+05:30",
+        "weather_data_time": "2026-04-21T20:00:05+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6161,
+                "lat": 13.0007
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.63,
+                "feels_like": 30.4,
+                "temp_min": 29.96,
+                "temp_max": 32.96,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781805,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731617,
+                "sunset": 1776776558
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560053": {
+        "api_call_timestamp": "2026-04-21T20:00:06.983637+05:30",
+        "weather_data_time": "2026-04-21T20:00:06+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5731,
+                "lat": 12.9689
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.58,
+                "temp_min": 29.97,
+                "temp_max": 32.97,
+                "pressure": 1008,
+                "humidity": 31,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781806,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731629,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560102": {
+        "api_call_timestamp": "2026-04-21T20:00:08.067169+05:30",
+        "weather_data_time": "2026-04-21T19:56:27+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6389,
+                "lat": 12.9116
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.01,
+                "feels_like": 30.83,
+                "temp_min": 30.82,
+                "temp_max": 33.15,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781587,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731616,
+                "sunset": 1776776547
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560027": {
+        "api_call_timestamp": "2026-04-21T20:00:09.187677+05:30",
+        "weather_data_time": "2026-04-21T19:50:10+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5946,
+                "lat": 12.9716
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.65,
+                "feels_like": 30.43,
+                "temp_min": 29.95,
+                "temp_max": 32.96,
+                "pressure": 1007,
+                "humidity": 30,
+                "sea_level": 1007,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781210,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731624,
+                "sunset": 1776776561
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560078": {
+        "api_call_timestamp": "2026-04-21T20:00:10.260991+05:30",
+        "weather_data_time": "2026-04-21T20:00:10+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5977,
+                "lat": 12.914
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.57,
+                "feels_like": 30.68,
+                "temp_min": 30.59,
+                "temp_max": 32.92,
+                "pressure": 1008,
+                "humidity": 33,
+                "sea_level": 1008,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781810,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731626,
+                "sunset": 1776776557
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560011": {
+        "api_call_timestamp": "2026-04-21T20:00:11.336768+05:30",
+        "weather_data_time": "2026-04-21T20:00:11+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5856,
+                "lat": 12.9367
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.64,
+                "feels_like": 30.64,
+                "temp_min": 30.53,
+                "temp_max": 32.86,
+                "pressure": 1008,
+                "humidity": 32,
+                "sea_level": 1008,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781811,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731628,
+                "sunset": 1776776562
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560107": {
+        "api_call_timestamp": "2026-04-21T20:00:12.402743+05:30",
+        "weather_data_time": "2026-04-21T19:51:09+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4926,
+                "lat": 13.0861
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.33,
+                "feels_like": 31.2,
+                "temp_min": 30.2,
+                "temp_max": 33.2,
+                "pressure": 1006,
+                "humidity": 30,
+                "sea_level": 1006,
+                "grnd_level": 909
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 5.41,
+                "deg": 111,
+                "gust": 9.38
+            },
+            "clouds": {
+                "all": 6
+            },
+            "dt": 1776781269,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731642,
+                "sunset": 1776776592
+            },
+            "timezone": 19800,
+            "id": 1261539,
+            "name": "Nelamangala",
+            "cod": 200
+        }
+    },
+    "560015": {
+        "api_call_timestamp": "2026-04-21T20:00:13.478070+05:30",
+        "weather_data_time": "2026-04-21T20:00:13+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5227,
+                "lat": 13.0464
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.94,
+                "feels_like": 30.75,
+                "temp_min": 29.93,
+                "temp_max": 32.93,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781813,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731637,
+                "sunset": 1776776583
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560012": {
+        "api_call_timestamp": "2026-04-21T20:00:14.565820+05:30",
+        "weather_data_time": "2026-04-21T20:00:05+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5717,
+                "lat": 13.0052
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.79,
+                "feels_like": 30.58,
+                "temp_min": 29.9,
+                "temp_max": 32.9,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781805,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731627,
+                "sunset": 1776776569
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560021": {
+        "api_call_timestamp": "2026-04-21T20:00:15.644539+05:30",
+        "weather_data_time": "2026-04-21T20:00:15+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.555,
+                "lat": 13.0064
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.73,
+                "feels_like": 30.62,
+                "temp_min": 29.85,
+                "temp_max": 32.85,
+                "pressure": 1008,
+                "humidity": 31,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781815,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731631,
+                "sunset": 1776776573
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560056": {
+        "api_call_timestamp": "2026-04-21T20:00:16.738591+05:30",
+        "weather_data_time": "2026-04-21T20:00:16+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.4996,
+                "lat": 12.9596
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.21,
+                "feels_like": 31.59,
+                "temp_min": 31.04,
+                "temp_max": 33.37,
+                "pressure": 1008,
+                "humidity": 34,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781816,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731647,
+                "sunset": 1776776583
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "562120": {
+        "api_call_timestamp": "2026-04-21T20:00:17.826897+05:30",
+        "weather_data_time": "2026-04-21T20:00:17+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.36,
+                "lat": 12.96
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.19,
+                "feels_like": 32.37,
+                "temp_min": 31.28,
+                "temp_max": 33.57,
+                "pressure": 1008,
+                "humidity": 39,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 6.78,
+                "deg": 120,
+                "gust": 11.96
+            },
+            "clouds": {
+                "all": 7
+            },
+            "dt": 1776781817,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731680,
+                "sunset": 1776776617
+            },
+            "timezone": 19800,
+            "id": 1264514,
+            "name": "M\u0101gadi",
+            "cod": 200
+        }
+    },
+    "560071": {
+        "api_call_timestamp": "2026-04-21T20:00:18.909810+05:30",
+        "weather_data_time": "2026-04-21T19:59:33+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.1139,
+                "lat": 12.1666
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "scattered clouds",
+                    "icon": "03n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.96,
+                "feels_like": 29.85,
+                "temp_min": 31.96,
+                "temp_max": 31.96,
+                "pressure": 1006,
+                "humidity": 18,
+                "sea_level": 1006,
+                "grnd_level": 930
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.37,
+                "deg": 133,
+                "gust": 6.81
+            },
+            "clouds": {
+                "all": 38
+            },
+            "dt": 1776781773,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731782,
+                "sunset": 1776776634
+            },
+            "timezone": 19800,
+            "id": 1266267,
+            "name": "Kolleg\u0101l",
+            "cod": 200
+        }
+    },
+    "560067": {
+        "api_call_timestamp": "2026-04-21T20:00:19.985841+05:30",
+        "weather_data_time": "2026-04-21T20:00:19+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.1334,
+                "lat": 12.1518
+            },
+            "weather": [
+                {
+                    "id": 802,
+                    "main": "Clouds",
+                    "description": "scattered clouds",
+                    "icon": "03n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.35,
+                "feels_like": 29.31,
+                "temp_min": 31.35,
+                "temp_max": 31.35,
+                "pressure": 1007,
+                "humidity": 18,
+                "sea_level": 1007,
+                "grnd_level": 929
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 3.8,
+                "deg": 126,
+                "gust": 8.48
+            },
+            "clouds": {
+                "all": 32
+            },
+            "dt": 1776781819,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731778,
+                "sunset": 1776776628
+            },
+            "timezone": 19800,
+            "id": 1266267,
+            "name": "Kolleg\u0101l",
+            "cod": 200
+        }
+    },
+    "560063": {
+        "api_call_timestamp": "2026-04-21T20:00:21.069827+05:30",
+        "weather_data_time": "2026-04-21T20:00:21+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6077,
+                "lat": 13.128
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.13,
+                "feels_like": 29.69,
+                "temp_min": 29.86,
+                "temp_max": 32.86,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 909
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781821,
+            "sys": {
+                "type": 2,
+                "id": 2094561,
+                "country": "IN",
+                "sunrise": 1776731612,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560113": {
+        "api_call_timestamp": "2026-04-21T20:00:22.159798+05:30",
+        "weather_data_time": "2026-04-21T20:00:22+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6597,
+                "lat": 13.0251
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.33,
+                "feels_like": 29.81,
+                "temp_min": 29.99,
+                "temp_max": 32.99,
+                "pressure": 1008,
+                "humidity": 27,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781822,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731605,
+                "sunset": 1776776548
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560035": {
+        "api_call_timestamp": "2026-04-21T20:00:23.238127+05:30",
+        "weather_data_time": "2026-04-21T20:00:23+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6957,
+                "lat": 12.9075
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.78,
+                "feels_like": 30.36,
+                "temp_min": 30.74,
+                "temp_max": 33.07,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781823,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731603,
+                "sunset": 1776776534
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560095": {
+        "api_call_timestamp": "2026-04-21T20:00:24.334960+05:30",
+        "weather_data_time": "2026-04-21T19:56:26+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6245,
+                "lat": 12.9352
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.86,
+                "feels_like": 30.55,
+                "temp_min": 30.75,
+                "temp_max": 33.09,
+                "pressure": 1007,
+                "humidity": 29,
+                "sea_level": 1007,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781586,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731618,
+                "sunset": 1776776552
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560108": {
+        "api_call_timestamp": "2026-04-21T20:00:25.431915+05:30",
+        "weather_data_time": "2026-04-21T20:00:25+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5644,
+                "lat": 12.8624
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.38,
+                "feels_like": 30.7,
+                "temp_min": 30.64,
+                "temp_max": 32.97,
+                "pressure": 1008,
+                "humidity": 35,
+                "sea_level": 1008,
+                "grnd_level": 916
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781825,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731637,
+                "sunset": 1776776563
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560111": {
+        "api_call_timestamp": "2026-04-21T20:00:26.531987+05:30",
+        "weather_data_time": "2026-04-21T19:54:55+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5634,
+                "lat": 12.8977
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.54,
+                "feels_like": 30.64,
+                "temp_min": 30.7,
+                "temp_max": 33.03,
+                "pressure": 1006,
+                "humidity": 33,
+                "sea_level": 1006,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781495,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731635,
+                "sunset": 1776776565
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560082": {
+        "api_call_timestamp": "2026-04-21T20:00:27.627171+05:30",
+        "weather_data_time": "2026-04-21T20:00:27+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5141,
+                "lat": 12.8233
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.05,
+                "feels_like": 32,
+                "temp_min": 31.38,
+                "temp_max": 33.71,
+                "pressure": 1008,
+                "humidity": 38,
+                "sea_level": 1008,
+                "grnd_level": 920
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 0.89,
+                "deg": 113,
+                "gust": 2.68
+            },
+            "clouds": {
+                "all": 4
+            },
+            "dt": 1776781827,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731651,
+                "sunset": 1776776573
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560114": {
+        "api_call_timestamp": "2026-04-21T20:00:28.702091+05:30",
+        "weather_data_time": "2026-04-21T20:00:28+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6269,
+                "lat": 12.8705
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.52,
+                "feels_like": 30.62,
+                "temp_min": 30.61,
+                "temp_max": 32.94,
+                "pressure": 1008,
+                "humidity": 33,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781828,
+            "sys": {
+                "type": 2,
+                "id": 2099731,
+                "country": "IN",
+                "sunrise": 1776731621,
+                "sunset": 1776776548
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560081": {
+        "api_call_timestamp": "2026-04-21T20:00:29.771757+05:30",
+        "weather_data_time": "2026-04-21T20:00:29+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7043,
+                "lat": 12.8017
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.72,
+                "feels_like": 30.73,
+                "temp_min": 30.77,
+                "temp_max": 33.1,
+                "pressure": 1008,
+                "humidity": 32,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781829,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731606,
+                "sunset": 1776776526
+            },
+            "timezone": 19800,
+            "id": 1278609,
+            "name": "Anekal",
+            "cod": 200
+        }
+    },
+    "560097": {
+        "api_call_timestamp": "2026-04-21T20:00:30.860962+05:30",
+        "weather_data_time": "2026-04-21T20:00:30+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5595,
+                "lat": 13.0794
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.74,
+                "feels_like": 30.42,
+                "temp_min": 29.87,
+                "temp_max": 32.87,
+                "pressure": 1008,
+                "humidity": 29,
+                "sea_level": 1008,
+                "grnd_level": 910
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781830,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731626,
+                "sunset": 1776776575
+            },
+            "timezone": 19800,
+            "id": 1252758,
+            "name": "Yelahanka",
+            "cod": 200
+        }
+    },
+    "560040": {
+        "api_call_timestamp": "2026-04-21T20:00:31.952777+05:30",
+        "weather_data_time": "2026-04-21T20:00:31+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5287,
+                "lat": 12.9583
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.11,
+                "feels_like": 31.46,
+                "temp_min": 30.88,
+                "temp_max": 33.21,
+                "pressure": 1008,
+                "humidity": 34,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781831,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731640,
+                "sunset": 1776776576
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560020": {
+        "api_call_timestamp": "2026-04-21T20:00:33.029738+05:30",
+        "weather_data_time": "2026-04-21T20:00:30+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5708,
+                "lat": 12.9924
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.85,
+                "feels_like": 30.76,
+                "temp_min": 30.02,
+                "temp_max": 33.02,
+                "pressure": 1008,
+                "humidity": 31,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781830,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731628,
+                "sunset": 1776776568
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560048": {
+        "api_call_timestamp": "2026-04-21T20:00:34.107193+05:30",
+        "weather_data_time": "2026-04-21T20:00:34+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7159,
+                "lat": 12.9922
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.41,
+                "feels_like": 29.89,
+                "temp_min": 30.06,
+                "temp_max": 33.07,
+                "pressure": 1008,
+                "humidity": 27,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781834,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731593,
+                "sunset": 1776776533
+            },
+            "timezone": 19800,
+            "id": 1269936,
+            "name": "Hoskote",
+            "cod": 200
+        }
+    },
+    "562163": {
+        "api_call_timestamp": "2026-04-21T20:00:35.184169+05:30",
+        "weather_data_time": "2026-04-21T20:00:35+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.54,
+                "lat": 13.2
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.14,
+                "feels_like": 28.62,
+                "temp_min": 30.04,
+                "temp_max": 31.53,
+                "pressure": 1008,
+                "humidity": 26,
+                "sea_level": 1008,
+                "grnd_level": 908
+            },
+            "visibility": 8000,
+            "wind": {
+                "speed": 4.63,
+                "deg": 110
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781835,
+            "sys": {
+                "type": 1,
+                "id": 9208,
+                "country": "IN",
+                "sunrise": 1776731624,
+                "sunset": 1776776587
+            },
+            "timezone": 19800,
+            "id": 1272473,
+            "name": "Dod Ball\u0101pur",
+            "cod": 200
+        }
+    },
+    "560103": {
+        "api_call_timestamp": "2026-04-21T20:00:36.273916+05:30",
+        "weather_data_time": "2026-04-21T20:00:36+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7057,
+                "lat": 12.9356
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.47,
+                "temp_min": 30.16,
+                "temp_max": 33.16,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781836,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731599,
+                "sunset": 1776776533
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560093": {
+        "api_call_timestamp": "2026-04-21T20:00:37.364075+05:30",
+        "weather_data_time": "2026-04-21T20:00:37+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6522,
+                "lat": 12.9861
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.42,
+                "feels_like": 30.08,
+                "temp_min": 29.92,
+                "temp_max": 32.92,
+                "pressure": 1008,
+                "humidity": 29,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781837,
+            "sys": {
+                "type": 2,
+                "id": 2105374,
+                "country": "IN",
+                "sunrise": 1776731609,
+                "sunset": 1776776548
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560038": {
+        "api_call_timestamp": "2026-04-21T20:00:38.436881+05:30",
+        "weather_data_time": "2026-04-21T20:00:04+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5687,
+                "lat": 12.9418
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.68,
+                "feels_like": 30.81,
+                "temp_min": 30.55,
+                "temp_max": 32.88,
+                "pressure": 1008,
+                "humidity": 33,
+                "sea_level": 1008,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781804,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731631,
+                "sunset": 1776776566
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560087": {
+        "api_call_timestamp": "2026-04-21T20:00:39.594922+05:30",
+        "weather_data_time": "2026-04-21T20:00:39+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.7466,
+                "lat": 12.9413
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.27,
+                "temp_min": 30.21,
+                "temp_max": 33.21,
+                "pressure": 1008,
+                "humidity": 28,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781839,
+            "sys": {
+                "type": 1,
+                "id": 9205,
+                "country": "IN",
+                "sunrise": 1776731589,
+                "sunset": 1776776523
+            },
+            "timezone": 19800,
+            "id": 1269936,
+            "name": "Hoskote",
+            "cod": 200
+        }
+    },
+    "560033": {
+        "api_call_timestamp": "2026-04-21T20:00:40.686055+05:30",
+        "weather_data_time": "2026-04-21T20:00:40+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.1098,
+                "lat": 13.0079
+            },
+            "weather": [
+                {
+                    "id": 800,
+                    "main": "Clear",
+                    "description": "clear sky",
+                    "icon": "01n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 30.93,
+                "feels_like": 28.98,
+                "temp_min": 30.93,
+                "temp_max": 30.93,
+                "pressure": 1008,
+                "humidity": 19,
+                "sea_level": 1008,
+                "grnd_level": 918
+            },
+            "visibility": 10000,
+            "wind": {
+                "speed": 6.18,
+                "deg": 113,
+                "gust": 14.33
+            },
+            "clouds": {
+                "all": 9
+            },
+            "dt": 1776781840,
+            "sys": {
+                "country": "IN",
+                "sunrise": 1776731738,
+                "sunset": 1776776680
+            },
+            "timezone": 19800,
+            "id": 1265591,
+            "name": "Kunigal",
+            "cod": 200
+        }
+    },
+    "560042": {
+        "api_call_timestamp": "2026-04-21T20:00:41.780078+05:30",
+        "weather_data_time": "2026-04-21T20:00:41+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6124,
+                "lat": 12.982
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.69,
+                "feels_like": 30.47,
+                "temp_min": 30.02,
+                "temp_max": 33.02,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 912
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 6.71,
+                "deg": 117,
+                "gust": 16.99
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781841,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731619,
+                "sunset": 1776776558
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560085": {
+        "api_call_timestamp": "2026-04-21T20:00:42.860948+05:30",
+        "weather_data_time": "2026-04-21T20:00:42+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5419,
+                "lat": 12.932
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.93,
+                "feels_like": 31.24,
+                "temp_min": 30.94,
+                "temp_max": 33.27,
+                "pressure": 1008,
+                "humidity": 34,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781842,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731638,
+                "sunset": 1776776572
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560061": {
+        "api_call_timestamp": "2026-04-21T20:00:43.938957+05:30",
+        "weather_data_time": "2026-04-21T20:00:43+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5492,
+                "lat": 12.9089
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.7,
+                "feels_like": 30.96,
+                "temp_min": 30.83,
+                "temp_max": 33.16,
+                "pressure": 1008,
+                "humidity": 34,
+                "sea_level": 1008,
+                "grnd_level": 915
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781843,
+            "sys": {
+                "type": 2,
+                "id": 2094842,
+                "country": "IN",
+                "sunrise": 1776731638,
+                "sunset": 1776776569
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560500": {
+        "api_call_timestamp": "2026-04-21T20:00:45.031253+05:30",
+        "weather_data_time": "2026-04-21T20:00:45+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.6583,
+                "lat": 12.8633
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.6,
+                "feels_like": 30.59,
+                "temp_min": 30.56,
+                "temp_max": 32.89,
+                "pressure": 1008,
+                "humidity": 32,
+                "sea_level": 1008,
+                "grnd_level": 914
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781845,
+            "sys": {
+                "type": 2,
+                "id": 2032888,
+                "country": "IN",
+                "sunrise": 1776731614,
+                "sunset": 1776776540
+            },
+            "timezone": 19800,
+            "id": 1277333,
+            "name": "Bengaluru",
+            "cod": 200
+        }
+    },
+    "560057": {
+        "api_call_timestamp": "2026-04-21T20:00:46.120881+05:30",
+        "weather_data_time": "2026-04-21T20:00:46+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5128,
+                "lat": 13.0465
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 32.02,
+                "feels_like": 30.84,
+                "temp_min": 30.02,
+                "temp_max": 33.02,
+                "pressure": 1008,
+                "humidity": 30,
+                "sea_level": 1008,
+                "grnd_level": 911
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781846,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731639,
+                "sunset": 1776776585
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    },
+    "560023": {
+        "api_call_timestamp": "2026-04-21T20:00:47.212844+05:30",
+        "weather_data_time": "2026-04-21T20:00:47+05:30",
+        "response": {
+            "coord": {
+                "lon": 77.5603,
+                "lat": 12.9756
+            },
+            "weather": [
+                {
+                    "id": 801,
+                    "main": "Clouds",
+                    "description": "few clouds",
+                    "icon": "02n"
+                }
+            ],
+            "base": "stations",
+            "main": {
+                "temp": 31.92,
+                "feels_like": 30.84,
+                "temp_min": 30.17,
+                "temp_max": 33.17,
+                "pressure": 1008,
+                "humidity": 31,
+                "sea_level": 1008,
+                "grnd_level": 913
+            },
+            "visibility": 6000,
+            "wind": {
+                "speed": 4.12,
+                "deg": 100
+            },
+            "clouds": {
+                "all": 20
+            },
+            "dt": 1776781847,
+            "sys": {
+                "type": 2,
+                "id": 2017753,
+                "country": "IN",
+                "sunrise": 1776731632,
+                "sunset": 1776776570
+            },
+            "timezone": 19800,
+            "id": 6695236,
+            "name": "Kanija Bhavan",
+            "cod": 200
+        }
+    }
+}
