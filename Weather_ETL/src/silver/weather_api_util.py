@@ -10,7 +10,7 @@ from tqdm import tqdm
 
 logger = logging.getLogger(__name__)
 
-API_KEY = "6ff82a845dad8ea46c965471456560ee"
+API_KEY = ""
 
 def weather_api_call(df: pd.DataFrame) -> dict:
     weather_api_json = {}
