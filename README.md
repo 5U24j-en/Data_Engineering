@@ -1,6 +1,6 @@
 # Data_Engineering
 
-Uploading and Documnting my Learning.
+Uploading and Documenting my Learning.
 NOTES LINK
 - https://github.com/5U24j-en/Notes/blob/main/PySpark/Apache%20Spark.md
 - https://github.com/5U24j-en/Notes/blob/main/PySpark/Apache%20Spark%202.md
